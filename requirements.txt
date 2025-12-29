@@ -1,0 +1,7 @@
+crewai
+langchain
+langchain-openai
+langchain-google-genai
+python-dotenv
+argparse
+openai==1.83.0

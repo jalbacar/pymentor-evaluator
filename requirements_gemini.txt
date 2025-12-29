@@ -1,0 +1,7 @@
+crewai
+langchain
+langchain-google-genai
+python-dotenv
+argparse
+rich
+asyncio
