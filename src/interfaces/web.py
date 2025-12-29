@@ -121,11 +121,25 @@ with col1:
     
     code = ""
     if input_method == "Paste code":
+        # Initialize session state for code if not exists
+        if 'code_input' not in st.session_state:
+            st.session_state.code_input = ""
+        
+        # Clear button
+        col_input, col_clear = st.columns([5, 1])
+        with col_clear:
+            if st.button("🗑️ Clear", help="Clear code input", use_container_width=True):
+                st.session_state.code_input = ""
+                st.rerun()
+        
         code = st.text_area(
             "Paste your Python code here",
+            value=st.session_state.code_input,
             height=400,
-            placeholder="def my_function():\n    # Your code here\n    pass"
+            placeholder="def my_function():\n    # Your code here\n    pass",
+            key="code_area"
         )
+        st.session_state.code_input = code
     else:
         uploaded_file = st.file_uploader("Upload Python file", type=['py'])
         if uploaded_file:
