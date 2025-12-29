@@ -7,11 +7,11 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from crewai import Crew
-from agents import CodeReviewAgents
-from tasks import CodeReviewTasks
-from translation_agents import TranslationAgents
-from translation_tasks import TranslationTasks
-from certification_levels import get_active_agents, get_level_info
+from src.core.agents import CodeReviewAgents
+from src.core.tasks import CodeReviewTasks
+from src.translation.agents import TranslationAgents
+from src.translation.tasks import TranslationTasks
+from src.certification.levels import get_active_agents, get_level_info
 
 async def translate_results_async(results, target_language):
     """

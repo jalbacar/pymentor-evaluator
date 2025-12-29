@@ -1,44 +1,21 @@
-# Code Quality Evaluation System
+# 🐍 Python Code Quality Evaluator
 
-This application evaluates code quality using specialized AI agents with multi-language support.
+AI-powered code quality evaluation using CrewAI agents with multi-language support and certification level awareness.
 
-## Setup
+## ✨ Features
 
-1. Install requirements:
-```bash
-pip install -r requirements_gemini.txt
-```
+- 🤖 Multi-agent code review system powered by AI
+- 🔒 Security vulnerability detection
+- ⚡ Performance optimization suggestions
+- 📚 Documentation quality analysis
+- 🌍 Multi-language translation support (5 languages)
+- 🎓 Certification level-aware evaluation (PCEP, PCAP, PCPP)
+- 🌐 Web interface with Streamlit
+- 💻 Command-line interface
+- 🔑 Multi-provider AI support (OpenAI, OpenRouter)
 
-2. Create `.env` file with your OpenAI API key:
-```env
-OPENAI_API_KEY=your-api-key-here
-```
+## 📁 Project Structure
 
-3. Get an OpenAI API key:
-   - Go to [OpenAI Platform](https://platform.openai.com/api-keys)
-   - Create an API key
-
-## Usage
-
-### Command Line Interface (CLI)
-```bash
-# Evaluate code from a file (English output by default)
-python translation_cli.py -f path/to/code.py -l python
-
-# Evaluate with Spanish translation
-python translation_cli.py -f path/to/code.py -l python -o es
-
-# Evaluate with Catalan translation
-python translation_cli.py -f path/to/code.py -l python -o ca
-
-# Evaluate with Galician translation
-python translation_cli.py -f path/to/code.py -l python -o gl
-
-# Evaluate with Basque translation
-python translation_cli.py -f path/to/code.py -l python -o eu
-
-# Evaluate inline code snippet
-python translation_cli.py -c "def example(): return True" -l python
 
 # Verbose output with detailed report
 python translation_cli.py -f path/to/code.js -l javascript -v

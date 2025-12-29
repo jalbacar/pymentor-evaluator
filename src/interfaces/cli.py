@@ -4,7 +4,7 @@ import json
 from dotenv import load_dotenv
 load_dotenv()
 
-from translation_main import evaluate_code
+from src.core.evaluator import evaluate_code
 from recommendations_generator import save_recommendations
 from rich.console import Console
 from rich.panel import Panel
