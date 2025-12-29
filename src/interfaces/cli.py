@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from src.core.evaluator import evaluate_code
-from recommendations_generator import save_recommendations
+from src.recommendations.generator import save_recommendations
 from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
